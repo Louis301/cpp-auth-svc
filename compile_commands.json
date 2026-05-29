@@ -1,0 +1,7 @@
+[
+{
+  "directory": "/home/louis/Projects/cpp-auth-svc/build",
+  "command": "/usr/bin/g++-13 -DCPPHTTPLIB_OPENSSL_SUPPORT -isystem /home/louis/Projects/cpp-auth-svc/build/_deps/cpp-httplib-src -std=gnu++20 -o CMakeFiles/cpp-auth-svc.dir/src/main.cpp.o -c /home/louis/Projects/cpp-auth-svc/src/main.cpp",
+  "file": "/home/louis/Projects/cpp-auth-svc/src/main.cpp"
+}
+]
